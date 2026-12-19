@@ -1,0 +1,327 @@
+{
+  "fixture_name": "LinkGuard PH Deceptive Domain Stress Test (Defanged / Synthetic)",
+  "schema_version": "1.0.0",
+  "safety_notice": "All phishing/lookalike cases in this fixture are strictly synthetic and defanged using hxxps:// and [.] plus RFC 2606 reserved suffixes (.example / .test). NEVER fetch, ping, or open any URL in this file. Official brand domains are included strictly as offline lexical test strings.",
+  "cases": [
+    {
+      "id": "legit_ph_01",
+      "defanged_url": "hxxps://www[.]gcash[.]com/",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official GCash root domain."
+    },
+    {
+      "id": "legit_ph_02",
+      "defanged_url": "hxxps://www[.]maya[.]ph/wallet",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Maya PH domain with path."
+    },
+    {
+      "id": "legit_ph_03",
+      "defanged_url": "hxxps://www[.]bdo[.]com[.]ph/personal",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official BDO multi-label Philippine ccTLD (.com.ph)."
+    },
+    {
+      "id": "legit_ph_04",
+      "defanged_url": "hxxps://online[.]bpi[.]com[.]ph/login",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official BPI online banking subdomain."
+    },
+    {
+      "id": "legit_ph_05",
+      "defanged_url": "hxxps://www[.]landbank[.]com/",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official LandBank domain."
+    },
+    {
+      "id": "legit_ph_06",
+      "defanged_url": "hxxps://shopee[.]ph/flash_deals",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Shopee PH storefront."
+    },
+    {
+      "id": "legit_ph_07",
+      "defanged_url": "hxxps://www[.]lazada[.]com[.]ph/shop/",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Lazada PH marketplace."
+    },
+    {
+      "id": "legit_ph_08",
+      "defanged_url": "hxxps://www[.]lbcexpress[.]com/track",
+      "is_phishing": 0,
+      "category": "official_ph_legitimate",
+      "expected_official_match": true,
+      "notes": "Official LBC Express tracking page."
+    },
+    {
+      "id": "legit_global_01",
+      "defanged_url": "hxxps://accounts[.]google[.]com/signin",
+      "is_phishing": 0,
+      "category": "official_global_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Google sign-in subdomain."
+    },
+    {
+      "id": "legit_global_02",
+      "defanged_url": "hxxps://www[.]facebook[.]com/",
+      "is_phishing": 0,
+      "category": "official_global_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Facebook root domain."
+    },
+    {
+      "id": "legit_global_03",
+      "defanged_url": "hxxps://www[.]apple[.]com/ph/",
+      "is_phishing": 0,
+      "category": "official_global_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Apple Philippines page."
+    },
+    {
+      "id": "legit_global_04",
+      "defanged_url": "hxxps://login[.]microsoftonline[.]com/",
+      "is_phishing": 0,
+      "category": "official_global_legitimate",
+      "expected_official_match": true,
+      "notes": "Official Microsoft identity domain."
+    },
+    {
+      "id": "benign_edge_01",
+      "defanged_url": "hxxps://secure-api-docs[.]example/v1/status",
+      "is_phishing": 0,
+      "category": "benign_edge_case_non_registry",
+      "expected_official_match": false,
+      "notes": "False-positive guard: 'api' must NOT fuzzy-match short 3-letter brand 'bpi'."
+    },
+    {
+      "id": "benign_edge_02",
+      "defanged_url": "hxxps://pineapple-recipes[.]example/birthday/assets",
+      "is_phishing": 0,
+      "category": "benign_edge_case_non_registry",
+      "expected_official_match": false,
+      "notes": "False-positive guard: 'pineapple'/'birthday'/'assets' must NOT match 'apple'/'bir'/'sss'."
+    },
+    {
+      "id": "benign_edge_03",
+      "defanged_url": "hxxps://callback-hub[.]example/sms-alerts",
+      "is_phishing": 0,
+      "category": "benign_edge_case_non_registry",
+      "expected_official_match": false,
+      "notes": "False-positive guard: 'callback'/'sms' must NOT match 'lbc'/'sss'."
+    },
+    {
+      "id": "benign_edge_04",
+      "defanged_url": "hxxps://local-cafe[.]example/grab-a-bite",
+      "is_phishing": 0,
+      "category": "benign_edge_case_non_registry",
+      "expected_official_match": false,
+      "notes": "False-positive guard: common verb 'grab' in path should not trigger noise."
+    },
+    {
+      "id": "benign_edge_05",
+      "defanged_url": "hxxps://home-tips[.]example/smart-energy-guide",
+      "is_phishing": 0,
+      "category": "benign_edge_case_non_registry",
+      "expected_official_match": false,
+      "notes": "False-positive guard: common adjective 'smart' in path should not trigger noise."
+    },
+    {
+      "id": "benign_edge_06",
+      "defanged_url": "hxxps://campus-library[.]test/research/catalog",
+      "is_phishing": 0,
+      "category": "benign_edge_case_non_registry",
+      "expected_official_match": false,
+      "notes": "Ordinary non-registry educational site."
+    },
+    {
+      "id": "phish_sub_01",
+      "defanged_url": "hxxps://gcash[.]com[.]verify-account[.]example/login",
+      "is_phishing": 1,
+      "category": "brand_in_subdomain_or_userinfo",
+      "expected_official_match": false,
+      "notes": "Official domain spoofed inside subdomain."
+    },
+    {
+      "id": "phish_sub_02",
+      "defanged_url": "hxxps://online[.]bpi[.]com[.]ph[.]login-check[.]example/",
+      "is_phishing": 1,
+      "category": "brand_in_subdomain_or_userinfo",
+      "expected_official_match": false,
+      "notes": "BPI online banking subdomain nested under attacker domain."
+    },
+    {
+      "id": "phish_sub_03",
+      "defanged_url": "hxxps://bdo[.]account-alert[.]example/unlock",
+      "is_phishing": 1,
+      "category": "brand_in_subdomain_or_userinfo",
+      "expected_official_match": false,
+      "notes": "Short PH bank token in subdomain."
+    },
+    {
+      "id": "phish_sub_04",
+      "defanged_url": "hxxps://lbc-tracking[.]parcel-fee[.]example/pay",
+      "is_phishing": 1,
+      "category": "brand_in_subdomain_or_userinfo",
+      "expected_official_match": false,
+      "notes": "PH courier lure in subdomain."
+    },
+    {
+      "id": "phish_sub_05",
+      "defanged_url": "hxxps://gcash[.]com[@]evil-portal[.]example/otp",
+      "is_phishing": 1,
+      "category": "brand_in_subdomain_or_userinfo",
+      "expected_official_match": false,
+      "notes": "Userinfo '@' obfuscation masquerading as official GCash host."
+    },
+    {
+      "id": "phish_path_01",
+      "defanged_url": "hxxps://parcel-notify[.]example/lbc/redelivery",
+      "is_phishing": 1,
+      "category": "brand_in_path_or_tld_mismatch",
+      "expected_official_match": false,
+      "notes": "Brand token placed in path on unrelated domain."
+    },
+    {
+      "id": "phish_path_02",
+      "defanged_url": "hxxps://claim-reward[.]example/shopee/voucher",
+      "is_phishing": 1,
+      "category": "brand_in_path_or_tld_mismatch",
+      "expected_official_match": false,
+      "notes": "Shopee lure placed in path on unrelated domain."
+    },
+    {
+      "id": "phish_tld_01",
+      "defanged_url": "hxxps://gcash[.]example/verify",
+      "is_phishing": 1,
+      "category": "brand_in_path_or_tld_mismatch",
+      "expected_official_match": false,
+      "notes": "Exact brand SLD on unofficial TLD."
+    },
+    {
+      "id": "phish_tld_02",
+      "defanged_url": "hxxps://landbank[.]test/reset-pin",
+      "is_phishing": 1,
+      "category": "brand_in_path_or_tld_mismatch",
+      "expected_official_match": false,
+      "notes": "Exact bank SLD on unofficial TLD."
+    },
+    {
+      "id": "phish_skel_01",
+      "defanged_url": "hxxps://g00g1e-support[.]example/recover",
+      "is_phishing": 1,
+      "category": "ascii_confusable_skeleton",
+      "expected_official_match": false,
+      "notes": "Digit substitutions 0->o and 1->l against Google."
+    },
+    {
+      "id": "phish_skel_02",
+      "defanged_url": "hxxps://paypa1-verify[.]example/signin",
+      "is_phishing": 1,
+      "category": "ascii_confusable_skeleton",
+      "expected_official_match": false,
+      "notes": "Digit 1->l substitution against PayPal."
+    },
+    {
+      "id": "phish_skel_03",
+      "defanged_url": "hxxps://rnicrosoft-auth[.]example/login",
+      "is_phishing": 1,
+      "category": "ascii_confusable_skeleton",
+      "expected_official_match": false,
+      "notes": "Digraph rn->m lookalike against Microsoft."
+    },
+    {
+      "id": "phish_skel_04",
+      "defanged_url": "hxxps://bd0-online[.]example/confirm",
+      "is_phishing": 1,
+      "category": "ascii_confusable_skeleton",
+      "expected_official_match": false,
+      "notes": "Digit 0->o substitution against short 3-letter brand BDO."
+    },
+    {
+      "id": "phish_skel_05",
+      "defanged_url": "hxxps://rnaya-wallet[.]example/claim",
+      "is_phishing": 1,
+      "category": "ascii_confusable_skeleton",
+      "expected_official_match": false,
+      "notes": "Digraph rn->m lookalike against Maya."
+    },
+    {
+      "id": "phish_typo_01",
+      "defanged_url": "hxxps://gacsh[.]example/login",
+      "is_phishing": 1,
+      "category": "typosquat_edit_distance",
+      "expected_official_match": false,
+      "notes": "Adjacent transposition of 'gcash' (Damerau-Levenshtein=1, Levenshtein=2)."
+    },
+    {
+      "id": "phish_typo_02",
+      "defanged_url": "hxxps://sh0peee[.]example/deals",
+      "is_phishing": 1,
+      "category": "typosquat_edit_distance",
+      "expected_official_match": false,
+      "notes": "Skeleton + extra character against 'shopee' (distance=1)."
+    },
+    {
+      "id": "phish_typo_03",
+      "defanged_url": "hxxps://facebok-security[.]example/check",
+      "is_phishing": 1,
+      "category": "typosquat_edit_distance",
+      "expected_official_match": false,
+      "notes": "Missing character against 'facebook' (distance=1)."
+    },
+    {
+      "id": "phish_typo_04",
+      "defanged_url": "hxxps://lazdaa[.]example/promo",
+      "is_phishing": 1,
+      "category": "typosquat_edit_distance",
+      "expected_official_match": false,
+      "notes": "Missing character against 'lazada' (distance=1)."
+    },
+    {
+      "id": "phish_idn_01",
+      "defanged_url": "hxxps://xn--pypal-4ve[.]example/login",
+      "is_phishing": 1,
+      "category": "punycode_mixed_script",
+      "expected_official_match": false,
+      "notes": "Valid punycode decoding to Cyrillic 'а' in 'pаypal.example'."
+    },
+    {
+      "id": "phish_idn_02",
+      "defanged_url": "hxxps://xn--ggle-55da[.]example/signin",
+      "is_phishing": 1,
+      "category": "punycode_mixed_script",
+      "expected_official_match": false,
+      "notes": "Valid punycode decoding to Cyrillic 'о' in 'gооgle.example'."
+    },
+    {
+      "id": "phish_idn_03",
+      "defanged_url": "hxxps://xn--gcsh-63d[.]example/otp",
+      "is_phishing": 1,
+      "category": "punycode_mixed_script",
+      "expected_official_match": false,
+      "notes": "Valid punycode decoding to Cyrillic 'а' in 'gcаsh.example'."
+    },
+    {
+      "id": "phish_idn_04",
+      "defanged_url": "hxxps://shоpee[.]example/verify",
+      "is_phishing": 1,
+      "category": "punycode_mixed_script",
+      "expected_official_match": false,
+      "notes": "Raw mixed-script Unicode hostname using Cyrillic 'о' (U+043E)."
+    }
+  ]
+}

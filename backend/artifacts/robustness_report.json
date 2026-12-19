@@ -1,0 +1,854 @@
+{
+  "deceptive_domain_stress_test": {
+    "generated_at_utc": "2026-12-19T07:41:04.950673+00:00",
+    "fixture_relpath": "ml/tests/deceptive_stress_test.json",
+    "fixture_safety_notice": "All phishing/lookalike cases in this fixture are strictly synthetic and defanged using hxxps:// and [.] plus RFC 2606 reserved suffixes (.example / .test). NEVER fetch, ping, or open any URL in this file. Official brand domains are included strictly as offline lexical test strings.",
+    "registry_relpath": "backend/artifacts/brand_registry.json",
+    "registry_brand_count": 40,
+    "registry_coverage_disclaimer": "Non-exhaustive academic prototype registry containing 40 curated everyday Philippine and global brands frequently impersonated in phishing links. Absence from this registry does NOT imply a domain is malicious, and matching a registered domain is an indicator only (Layer 1 ML still runs and compromised legitimate domains cannot be detected offline).",
+    "decision_threshold": 0.5,
+    "layer2_standalone_any_signal": {
+      "metrics": {
+        "total": 40,
+        "tp": 22,
+        "fp": 0,
+        "tn": 18,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "by_category": {
+        "ascii_confusable_skeleton": {
+          "total": 5,
+          "flagged_as_phishing": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        "benign_edge_case_non_registry": {
+          "total": 6,
+          "flagged_as_phishing": 0,
+          "correct": 6,
+          "accuracy": 1.0
+        },
+        "brand_in_path_or_tld_mismatch": {
+          "total": 4,
+          "flagged_as_phishing": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        },
+        "brand_in_subdomain_or_userinfo": {
+          "total": 5,
+          "flagged_as_phishing": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        "official_global_legitimate": {
+          "total": 4,
+          "flagged_as_phishing": 0,
+          "correct": 4,
+          "accuracy": 1.0
+        },
+        "official_ph_legitimate": {
+          "total": 8,
+          "flagged_as_phishing": 0,
+          "correct": 8,
+          "accuracy": 1.0
+        },
+        "punycode_mixed_script": {
+          "total": 4,
+          "flagged_as_phishing": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        },
+        "typosquat_edit_distance": {
+          "total": 4,
+          "flagged_as_phishing": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "layer2_standalone_high_severity_only": {
+      "metrics": {
+        "total": 40,
+        "tp": 20,
+        "fp": 0,
+        "tn": 18,
+        "fn": 2,
+        "accuracy": 0.95,
+        "precision": 1.0,
+        "recall": 0.909091,
+        "f1": 0.952381,
+        "false_positive_rate": 0.0
+      },
+      "by_category": {
+        "ascii_confusable_skeleton": {
+          "total": 5,
+          "flagged_as_phishing": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        "benign_edge_case_non_registry": {
+          "total": 6,
+          "flagged_as_phishing": 0,
+          "correct": 6,
+          "accuracy": 1.0
+        },
+        "brand_in_path_or_tld_mismatch": {
+          "total": 4,
+          "flagged_as_phishing": 2,
+          "correct": 2,
+          "accuracy": 0.5
+        },
+        "brand_in_subdomain_or_userinfo": {
+          "total": 5,
+          "flagged_as_phishing": 5,
+          "correct": 5,
+          "accuracy": 1.0
+        },
+        "official_global_legitimate": {
+          "total": 4,
+          "flagged_as_phishing": 0,
+          "correct": 4,
+          "accuracy": 1.0
+        },
+        "official_ph_legitimate": {
+          "total": 8,
+          "flagged_as_phishing": 0,
+          "correct": 8,
+          "accuracy": 1.0
+        },
+        "punycode_mixed_script": {
+          "total": 4,
+          "flagged_as_phishing": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        },
+        "typosquat_edit_distance": {
+          "total": 4,
+          "flagged_as_phishing": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "per_case_results": [
+      {
+        "id": "legit_ph_01",
+        "defanged_url": "hxxps://www[.]gcash[.]com/",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "gcash.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "gcash"
+        ]
+      },
+      {
+        "id": "legit_ph_02",
+        "defanged_url": "hxxps://www[.]maya[.]ph/wallet",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "maya.ph",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "maya"
+        ]
+      },
+      {
+        "id": "legit_ph_03",
+        "defanged_url": "hxxps://www[.]bdo[.]com[.]ph/personal",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "bdo.com.ph",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "bdo"
+        ]
+      },
+      {
+        "id": "legit_ph_04",
+        "defanged_url": "hxxps://online[.]bpi[.]com[.]ph/login",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "bpi.com.ph",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "bpi"
+        ]
+      },
+      {
+        "id": "legit_ph_05",
+        "defanged_url": "hxxps://www[.]landbank[.]com/",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "landbank.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "landbank"
+        ]
+      },
+      {
+        "id": "legit_ph_06",
+        "defanged_url": "hxxps://shopee[.]ph/flash_deals",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "shopee.ph",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "shopee"
+        ]
+      },
+      {
+        "id": "legit_ph_07",
+        "defanged_url": "hxxps://www[.]lazada[.]com[.]ph/shop/",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "lazada.com.ph",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "lazada"
+        ]
+      },
+      {
+        "id": "legit_ph_08",
+        "defanged_url": "hxxps://www[.]lbcexpress[.]com/track",
+        "category": "official_ph_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "lbcexpress.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "lbc"
+        ]
+      },
+      {
+        "id": "legit_global_01",
+        "defanged_url": "hxxps://accounts[.]google[.]com/signin",
+        "category": "official_global_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "google.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "google"
+        ]
+      },
+      {
+        "id": "legit_global_02",
+        "defanged_url": "hxxps://www[.]facebook[.]com/",
+        "category": "official_global_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "facebook.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "facebook"
+        ]
+      },
+      {
+        "id": "legit_global_03",
+        "defanged_url": "hxxps://www[.]apple[.]com/ph/",
+        "category": "official_global_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "apple.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "apple"
+        ]
+      },
+      {
+        "id": "legit_global_04",
+        "defanged_url": "hxxps://login[.]microsoftonline[.]com/",
+        "category": "official_global_legitimate",
+        "is_phishing": 0,
+        "registered_domain": "microsoftonline.com",
+        "is_official_registry_match": true,
+        "official_match_note": "Matches registered official domain in registry",
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [
+          "official_registry_match"
+        ],
+        "matched_brand_ids": [
+          "microsoft"
+        ]
+      },
+      {
+        "id": "benign_edge_01",
+        "defanged_url": "hxxps://secure-api-docs[.]example/v1/status",
+        "category": "benign_edge_case_non_registry",
+        "is_phishing": 0,
+        "registered_domain": "secure-api-docs.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [],
+        "matched_brand_ids": []
+      },
+      {
+        "id": "benign_edge_02",
+        "defanged_url": "hxxps://pineapple-recipes[.]example/birthday/assets",
+        "category": "benign_edge_case_non_registry",
+        "is_phishing": 0,
+        "registered_domain": "pineapple-recipes.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [],
+        "matched_brand_ids": []
+      },
+      {
+        "id": "benign_edge_03",
+        "defanged_url": "hxxps://callback-hub[.]example/sms-alerts",
+        "category": "benign_edge_case_non_registry",
+        "is_phishing": 0,
+        "registered_domain": "callback-hub.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [],
+        "matched_brand_ids": []
+      },
+      {
+        "id": "benign_edge_04",
+        "defanged_url": "hxxps://local-cafe[.]example/grab-a-bite",
+        "category": "benign_edge_case_non_registry",
+        "is_phishing": 0,
+        "registered_domain": "local-cafe.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [],
+        "matched_brand_ids": []
+      },
+      {
+        "id": "benign_edge_05",
+        "defanged_url": "hxxps://home-tips[.]example/smart-energy-guide",
+        "category": "benign_edge_case_non_registry",
+        "is_phishing": 0,
+        "registered_domain": "home-tips.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [],
+        "matched_brand_ids": []
+      },
+      {
+        "id": "benign_edge_06",
+        "defanged_url": "hxxps://campus-library[.]test/research/catalog",
+        "category": "benign_edge_case_non_registry",
+        "is_phishing": 0,
+        "registered_domain": "campus-library.test",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": false,
+        "layer2_max_severity": "info",
+        "layer2_boost": 0.0,
+        "layer2_signal_codes": [],
+        "matched_brand_ids": []
+      },
+      {
+        "id": "phish_sub_01",
+        "defanged_url": "hxxps://gcash[.]com[.]verify-account[.]example/login",
+        "category": "brand_in_subdomain_or_userinfo",
+        "is_phishing": 1,
+        "registered_domain": "verify-account.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "brand_domain_in_subdomain",
+          "brand_in_subdomain"
+        ],
+        "matched_brand_ids": [
+          "gcash"
+        ]
+      },
+      {
+        "id": "phish_sub_02",
+        "defanged_url": "hxxps://online[.]bpi[.]com[.]ph[.]login-check[.]example/",
+        "category": "brand_in_subdomain_or_userinfo",
+        "is_phishing": 1,
+        "registered_domain": "login-check.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "brand_domain_in_subdomain",
+          "brand_in_subdomain"
+        ],
+        "matched_brand_ids": [
+          "bpi"
+        ]
+      },
+      {
+        "id": "phish_sub_03",
+        "defanged_url": "hxxps://bdo[.]account-alert[.]example/unlock",
+        "category": "brand_in_subdomain_or_userinfo",
+        "is_phishing": 1,
+        "registered_domain": "account-alert.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "brand_in_subdomain"
+        ],
+        "matched_brand_ids": [
+          "bdo"
+        ]
+      },
+      {
+        "id": "phish_sub_04",
+        "defanged_url": "hxxps://lbc-tracking[.]parcel-fee[.]example/pay",
+        "category": "brand_in_subdomain_or_userinfo",
+        "is_phishing": 1,
+        "registered_domain": "parcel-fee.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "brand_in_subdomain"
+        ],
+        "matched_brand_ids": [
+          "lbc"
+        ]
+      },
+      {
+        "id": "phish_sub_05",
+        "defanged_url": "hxxps://gcash[.]com[@]evil-portal[.]example/otp",
+        "category": "brand_in_subdomain_or_userinfo",
+        "is_phishing": 1,
+        "registered_domain": "evil-portal.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "brand_domain_in_userinfo",
+          "brand_in_userinfo"
+        ],
+        "matched_brand_ids": [
+          "gcash"
+        ]
+      },
+      {
+        "id": "phish_path_01",
+        "defanged_url": "hxxps://parcel-notify[.]example/lbc/redelivery",
+        "category": "brand_in_path_or_tld_mismatch",
+        "is_phishing": 1,
+        "registered_domain": "parcel-notify.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "medium",
+        "layer2_boost": 0.35,
+        "layer2_signal_codes": [
+          "brand_in_path"
+        ],
+        "matched_brand_ids": [
+          "lbc"
+        ]
+      },
+      {
+        "id": "phish_path_02",
+        "defanged_url": "hxxps://claim-reward[.]example/shopee/voucher",
+        "category": "brand_in_path_or_tld_mismatch",
+        "is_phishing": 1,
+        "registered_domain": "claim-reward.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "medium",
+        "layer2_boost": 0.35,
+        "layer2_signal_codes": [
+          "brand_in_path"
+        ],
+        "matched_brand_ids": [
+          "shopee"
+        ]
+      },
+      {
+        "id": "phish_tld_01",
+        "defanged_url": "hxxps://gcash[.]example/verify",
+        "category": "brand_in_path_or_tld_mismatch",
+        "is_phishing": 1,
+        "registered_domain": "gcash.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "brand_tld_mismatch"
+        ],
+        "matched_brand_ids": [
+          "gcash"
+        ]
+      },
+      {
+        "id": "phish_tld_02",
+        "defanged_url": "hxxps://landbank[.]test/reset-pin",
+        "category": "brand_in_path_or_tld_mismatch",
+        "is_phishing": 1,
+        "registered_domain": "landbank.test",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "brand_tld_mismatch"
+        ],
+        "matched_brand_ids": [
+          "landbank"
+        ]
+      },
+      {
+        "id": "phish_skel_01",
+        "defanged_url": "hxxps://g00g1e-support[.]example/recover",
+        "category": "ascii_confusable_skeleton",
+        "is_phishing": 1,
+        "registered_domain": "g00g1e-support.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "brand_confusable_substring_in_sld",
+          "confusable_skeleton_match"
+        ],
+        "matched_brand_ids": [
+          "google"
+        ]
+      },
+      {
+        "id": "phish_skel_02",
+        "defanged_url": "hxxps://paypa1-verify[.]example/signin",
+        "category": "ascii_confusable_skeleton",
+        "is_phishing": 1,
+        "registered_domain": "paypa1-verify.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "brand_confusable_substring_in_sld",
+          "confusable_skeleton_match"
+        ],
+        "matched_brand_ids": [
+          "paypal"
+        ]
+      },
+      {
+        "id": "phish_skel_03",
+        "defanged_url": "hxxps://rnicrosoft-auth[.]example/login",
+        "category": "ascii_confusable_skeleton",
+        "is_phishing": 1,
+        "registered_domain": "rnicrosoft-auth.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "brand_confusable_substring_in_sld",
+          "confusable_skeleton_match"
+        ],
+        "matched_brand_ids": [
+          "microsoft"
+        ]
+      },
+      {
+        "id": "phish_skel_04",
+        "defanged_url": "hxxps://bd0-online[.]example/confirm",
+        "category": "ascii_confusable_skeleton",
+        "is_phishing": 1,
+        "registered_domain": "bd0-online.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "confusable_skeleton_match"
+        ],
+        "matched_brand_ids": [
+          "bdo"
+        ]
+      },
+      {
+        "id": "phish_skel_05",
+        "defanged_url": "hxxps://rnaya-wallet[.]example/claim",
+        "category": "ascii_confusable_skeleton",
+        "is_phishing": 1,
+        "registered_domain": "rnaya-wallet.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "confusable_skeleton_match"
+        ],
+        "matched_brand_ids": [
+          "maya"
+        ]
+      },
+      {
+        "id": "phish_typo_01",
+        "defanged_url": "hxxps://gacsh[.]example/login",
+        "category": "typosquat_edit_distance",
+        "is_phishing": 1,
+        "registered_domain": "gacsh.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "typosquat_edit_distance"
+        ],
+        "matched_brand_ids": [
+          "gcash"
+        ]
+      },
+      {
+        "id": "phish_typo_02",
+        "defanged_url": "hxxps://sh0peee[.]example/deals",
+        "category": "typosquat_edit_distance",
+        "is_phishing": 1,
+        "registered_domain": "sh0peee.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "brand_confusable_substring_in_sld"
+        ],
+        "matched_brand_ids": [
+          "shopee"
+        ]
+      },
+      {
+        "id": "phish_typo_03",
+        "defanged_url": "hxxps://facebok-security[.]example/check",
+        "category": "typosquat_edit_distance",
+        "is_phishing": 1,
+        "registered_domain": "facebok-security.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "typosquat_edit_distance"
+        ],
+        "matched_brand_ids": [
+          "facebook"
+        ]
+      },
+      {
+        "id": "phish_typo_04",
+        "defanged_url": "hxxps://lazdaa[.]example/promo",
+        "category": "typosquat_edit_distance",
+        "is_phishing": 1,
+        "registered_domain": "lazdaa.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.72,
+        "layer2_signal_codes": [
+          "typosquat_edit_distance"
+        ],
+        "matched_brand_ids": [
+          "lazada"
+        ]
+      },
+      {
+        "id": "phish_idn_01",
+        "defanged_url": "hxxps://xn--pypal-4ve[.]example/login",
+        "category": "punycode_mixed_script",
+        "is_phishing": 1,
+        "registered_domain": "p\u0430ypal.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.95,
+        "layer2_signal_codes": [
+          "punycode_idn",
+          "mixed_script_unicode",
+          "unicode_homoglyph_brand"
+        ],
+        "matched_brand_ids": [
+          "paypal"
+        ]
+      },
+      {
+        "id": "phish_idn_02",
+        "defanged_url": "hxxps://xn--ggle-55da[.]example/signin",
+        "category": "punycode_mixed_script",
+        "is_phishing": 1,
+        "registered_domain": "g\u043e\u043egle.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.95,
+        "layer2_signal_codes": [
+          "punycode_idn",
+          "mixed_script_unicode",
+          "unicode_homoglyph_brand"
+        ],
+        "matched_brand_ids": [
+          "google"
+        ]
+      },
+      {
+        "id": "phish_idn_03",
+        "defanged_url": "hxxps://xn--gcsh-63d[.]example/otp",
+        "category": "punycode_mixed_script",
+        "is_phishing": 1,
+        "registered_domain": "gc\u0430sh.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.95,
+        "layer2_signal_codes": [
+          "punycode_idn",
+          "mixed_script_unicode",
+          "unicode_homoglyph_brand"
+        ],
+        "matched_brand_ids": [
+          "gcash"
+        ]
+      },
+      {
+        "id": "phish_idn_04",
+        "defanged_url": "hxxps://sh\u043epee[.]example/verify",
+        "category": "punycode_mixed_script",
+        "is_phishing": 1,
+        "registered_domain": "sh\u043epee.example",
+        "is_official_registry_match": false,
+        "official_match_note": null,
+        "layer2_flagged": true,
+        "layer2_max_severity": "high",
+        "layer2_boost": 0.9216,
+        "layer2_signal_codes": [
+          "mixed_script_unicode",
+          "unicode_homoglyph_brand"
+        ],
+        "matched_brand_ids": [
+          "shopee"
+        ]
+      }
+    ],
+    "layer1_vs_layer1_plus_layer2": {
+      "status": "pending_ml_train_py",
+      "note": "Layer 1 ML model (ml/train.py) has not been created yet. Re-run run_deceptive_evaluation() from ml/train.py with its trained layer1_predict_proba callable to populate true Layer 1 vs. Layer 1 + Layer 2 metrics without benchmark contamination."
+    }
+  }
+}

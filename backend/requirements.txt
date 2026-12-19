@@ -11,6 +11,7 @@ psycopg[binary]==3.3.10   # PostgreSQL v3 driver with prebuilt binary wheel (cro
 
 # --- Offline Feature Extraction & Model Runtime ---
 tldextract==5.4.0         # Offline eTLD+1 parsing via TLDExtract(suffix_list_urls=())
+rapidfuzz==4.0.1          # Fast Levenshtein / Damerau-Levenshtein matching for Layer 2 deceptive-domain checks
 joblib==1.6.0             # Compact scikit-learn pipeline/model serialization
 pandas==3.1.2             # Tabular data loading for offline audit and feature pipelines
 numpy==2.5.5              # Vectorized numerical operations

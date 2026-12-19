@@ -1,0 +1,19 @@
+# Frontend build & packages
+node_modules/
+frontend/dist/
+
+# Python environments & cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets & local databases (keep .env.example files tracked)
+.env
+.env.local
+*.db
+
+# Raw downloaded datasets (fetched via script, not pushed to Git)
+ml/data/*.csv
+ml/data/*.gz
+ml/data/*.zip

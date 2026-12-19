@@ -1,0 +1,22 @@
+# LinkGuard PH — Pinned Python Dependencies (verified on Python 3.14.10)
+# Exact versions match `.\.venv\Scripts\python.exe -m pip list`.
+# No PyTorch, TensorFlow, Selenium, or Playwright: keeps Render Free under 512 MB RAM.
+
+# --- API & Database ---
+fastapi==0.168.3          # Async REST API framework for /scan, /history, /metrics endpoints
+uvicorn==0.58.0           # ASGI server running the FastAPI app
+pydantic==2.14.4          # Strict request/response schema validation (v2)
+SQLAlchemy==2.1.10        # ORM supporting SQLite locally and Neon Postgres in production
+psycopg[binary]==3.3.10   # PostgreSQL v3 driver with prebuilt binary wheel (cross-platform)
+
+# --- Offline Feature Extraction & Model Runtime ---
+tldextract==5.4.0         # Offline eTLD+1 parsing via TLDExtract(suffix_list_urls=())
+joblib==1.6.0             # Compact scikit-learn pipeline/model serialization
+pandas==3.1.2             # Tabular data loading for offline audit and feature pipelines
+numpy==2.5.5              # Vectorized numerical operations
+scikit-learn==1.10.0      # Classical ML models, preprocessing, and evaluation metrics
+xgboost==3.4.1            # Gradient-boosted trees (supports compact JSON/UBJ model loading)
+
+# --- Local ML / Dev Testing ---
+ucimlrepo==0.0.7          # Official UCI client used by ml/download_data.py (dataset ID 967)
+pytest==9.2.0             # Automated test runner for feature, leakage, and API tests

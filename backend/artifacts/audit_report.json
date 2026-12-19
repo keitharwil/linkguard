@@ -1,0 +1,529 @@
+{
+  "metadata": {
+    "dataset_name": "UCI PhiUSIIL Phishing URL (Website)",
+    "uci_dataset_id": 967,
+    "citation_doi": "10.1016/j.cose.2023.103545",
+    "license": "CC BY 4.0",
+    "source_csv_relpath": "ml/data/phiusiil_raw.csv",
+    "source_csv_size_bytes": 56462634,
+    "generated_at_utc": "2026-12-19T07:03:05.556457+00:00",
+    "python_version": "3.14.10",
+    "pandas_version": "3.1.2",
+    "tldextract_version": "5.4.0",
+    "offline_guarantee": "No URL from the dataset was fetched, pinged, curled, or opened. Domain parsing used tldextract.TLDExtract(suffix_list_urls=())."
+  },
+  "shape": {
+    "rows": 235795,
+    "columns": 55
+  },
+  "columns": [
+    "URL",
+    "URLLength",
+    "Domain",
+    "DomainLength",
+    "IsDomainIP",
+    "TLD",
+    "URLSimilarityIndex",
+    "CharContinuationRate",
+    "TLDLegitimateProb",
+    "URLCharProb",
+    "TLDLength",
+    "NoOfSubDomain",
+    "HasObfuscation",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "NoOfLettersInURL",
+    "LetterRatioInURL",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpacialCharRatioInURL",
+    "IsHTTPS",
+    "LineOfCode",
+    "LargestLineLength",
+    "HasTitle",
+    "Title",
+    "DomainTitleMatchScore",
+    "URLTitleMatchScore",
+    "HasFavicon",
+    "Robots",
+    "IsResponsive",
+    "NoOfURLRedirect",
+    "NoOfSelfRedirect",
+    "HasDescription",
+    "NoOfPopup",
+    "NoOfiFrame",
+    "HasExternalFormSubmit",
+    "HasSocialNet",
+    "HasSubmitButton",
+    "HasHiddenFields",
+    "HasPasswordField",
+    "Bank",
+    "Pay",
+    "Crypto",
+    "HasCopyrightInfo",
+    "NoOfImage",
+    "NoOfCSS",
+    "NoOfJS",
+    "NoOfSelfRef",
+    "NoOfEmptyRef",
+    "NoOfExternalRef",
+    "label"
+  ],
+  "dtypes": {
+    "URL": "str",
+    "URLLength": "int64",
+    "Domain": "str",
+    "DomainLength": "int64",
+    "IsDomainIP": "int64",
+    "TLD": "str",
+    "URLSimilarityIndex": "float64",
+    "CharContinuationRate": "float64",
+    "TLDLegitimateProb": "float64",
+    "URLCharProb": "float64",
+    "TLDLength": "int64",
+    "NoOfSubDomain": "int64",
+    "HasObfuscation": "int64",
+    "NoOfObfuscatedChar": "int64",
+    "ObfuscationRatio": "float64",
+    "NoOfLettersInURL": "int64",
+    "LetterRatioInURL": "float64",
+    "NoOfDegitsInURL": "int64",
+    "DegitRatioInURL": "float64",
+    "NoOfEqualsInURL": "int64",
+    "NoOfQMarkInURL": "int64",
+    "NoOfAmpersandInURL": "int64",
+    "NoOfOtherSpecialCharsInURL": "int64",
+    "SpacialCharRatioInURL": "float64",
+    "IsHTTPS": "int64",
+    "LineOfCode": "int64",
+    "LargestLineLength": "int64",
+    "HasTitle": "int64",
+    "Title": "str",
+    "DomainTitleMatchScore": "float64",
+    "URLTitleMatchScore": "float64",
+    "HasFavicon": "int64",
+    "Robots": "int64",
+    "IsResponsive": "int64",
+    "NoOfURLRedirect": "int64",
+    "NoOfSelfRedirect": "int64",
+    "HasDescription": "int64",
+    "NoOfPopup": "int64",
+    "NoOfiFrame": "int64",
+    "HasExternalFormSubmit": "int64",
+    "HasSocialNet": "int64",
+    "HasSubmitButton": "int64",
+    "HasHiddenFields": "int64",
+    "HasPasswordField": "int64",
+    "Bank": "int64",
+    "Pay": "int64",
+    "Crypto": "int64",
+    "HasCopyrightInfo": "int64",
+    "NoOfImage": "int64",
+    "NoOfCSS": "int64",
+    "NoOfJS": "int64",
+    "NoOfSelfRef": "int64",
+    "NoOfEmptyRef": "int64",
+    "NoOfExternalRef": "int64",
+    "label": "int64"
+  },
+  "missing_values": {
+    "total_missing_cells": 0,
+    "rows_with_any_missing": 0,
+    "columns_with_missing_count": 0,
+    "columns_with_zero_missing_count": 55,
+    "columns_with_missing": {}
+  },
+  "class_distribution": {
+    "raw_label_meaning": {
+      "1": "legitimate (MUST invert for phishing detection)",
+      "0": "phishing (MUST invert for phishing detection)"
+    },
+    "raw_label_counts": {
+      "0": {
+        "count": 100945,
+        "pct": 42.8105
+      },
+      "1": {
+        "count": 134850,
+        "pct": 57.1895
+      }
+    },
+    "inverted_target_formula": "is_phishing = 1 - label",
+    "inverted_target_counts": {
+      "is_phishing_0_legitimate": {
+        "is_phishing": 0,
+        "meaning": "legitimate",
+        "count": 134850,
+        "pct": 57.1895
+      },
+      "is_phishing_1_phishing": {
+        "is_phishing": 1,
+        "meaning": "phishing",
+        "count": 100945,
+        "pct": 42.8105
+      }
+    },
+    "polarity_verification_indicators": {
+      "label_0": {
+        "IsHTTPS_mean": 0.492238,
+        "IsDomainIP_mean": 0.00632,
+        "URLSimilarityIndex_mean": 49.616973,
+        "HasCopyrightInfo_mean": 0.057338,
+        "HasSocialNet_mean": 0.005062,
+        "URLLength_median": 34.0
+      },
+      "label_1": {
+        "IsHTTPS_mean": 1.0,
+        "IsDomainIP_mean": 0.0,
+        "URLSimilarityIndex_mean": 100.0,
+        "HasCopyrightInfo_mean": 0.808239,
+        "HasSocialNet_mean": 0.794557,
+        "URLLength_median": 26.0
+      }
+    }
+  },
+  "raw_url_pattern_rates": {
+    "available": true,
+    "normalization_note": "Computed on stripped raw URLs (case-insensitive for scheme and '://www.' checks).",
+    "patterns": {
+      "starts_with_https": {
+        "overall": {
+          "count": 184046,
+          "rate": 0.780534,
+          "pct": 78.0534
+        },
+        "label_1_legitimate": {
+          "count": 134850,
+          "total": 134850,
+          "rate": 1.0,
+          "pct": 100.0
+        },
+        "label_0_phishing": {
+          "count": 49196,
+          "total": 100945,
+          "rate": 0.487354,
+          "pct": 48.7354
+        },
+        "legit_minus_phish_pct_points": 51.2646
+      },
+      "starts_with_http": {
+        "overall": {
+          "count": 51749,
+          "rate": 0.219466,
+          "pct": 21.9466
+        },
+        "label_1_legitimate": {
+          "count": 0,
+          "total": 134850,
+          "rate": 0.0,
+          "pct": 0.0
+        },
+        "label_0_phishing": {
+          "count": 51749,
+          "total": 100945,
+          "rate": 0.512646,
+          "pct": 51.2646
+        },
+        "legit_minus_phish_pct_points": -51.2646
+      },
+      "contains_scheme_www": {
+        "overall": {
+          "count": 176611,
+          "rate": 0.749002,
+          "pct": 74.9002
+        },
+        "label_1_legitimate": {
+          "count": 134850,
+          "total": 134850,
+          "rate": 1.0,
+          "pct": 100.0
+        },
+        "label_0_phishing": {
+          "count": 41761,
+          "total": 100945,
+          "rate": 0.413701,
+          "pct": 41.3701
+        },
+        "legit_minus_phish_pct_points": 58.6299
+      },
+      "ends_with_slash": {
+        "overall": {
+          "count": 36813,
+          "rate": 0.156123,
+          "pct": 15.6123
+        },
+        "label_1_legitimate": {
+          "count": 0,
+          "total": 134850,
+          "rate": 0.0,
+          "pct": 0.0
+        },
+        "label_0_phishing": {
+          "count": 36813,
+          "total": 100945,
+          "rate": 0.364684,
+          "pct": 36.4684
+        },
+        "legit_minus_phish_pct_points": -36.4684
+      }
+    }
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 0,
+    "url": {
+      "total_rows": 235795,
+      "unique_exact_urls": 235370,
+      "duplicate_exact_url_rows_beyond_first": 425,
+      "unique_exact_urls_appearing_more_than_once": 425,
+      "unique_normalized_urls_strip_lower": 235370,
+      "duplicate_normalized_url_rows_beyond_first": 425,
+      "normalized_urls_with_conflicting_labels": 0
+    },
+    "dataset_domain_column": {
+      "unique_domains_lower": 220086,
+      "duplicate_domain_rows_beyond_first": 15709,
+      "unique_domains_appearing_more_than_once": 5526,
+      "domains_appearing_in_both_classes": 54,
+      "top_10_domains": [
+        {
+          "domain": "ipfs.io",
+          "total_rows": 1197,
+          "label_0_phishing": 1197,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "docs.google.com",
+          "total_rows": 526,
+          "label_0_phishing": 526,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "mail.deliverylifesupport.com",
+          "total_rows": 370,
+          "label_0_phishing": 370,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "cloudflare-ipfs.com",
+          "total_rows": 359,
+          "label_0_phishing": 359,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "storageapi.fleek.co",
+          "total_rows": 318,
+          "label_0_phishing": 318,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "gateway.pinata.cloud",
+          "total_rows": 275,
+          "label_0_phishing": 275,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "gateway.ipfs.io",
+          "total_rows": 249,
+          "label_0_phishing": 249,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "ipfs.litnet.work",
+          "total_rows": 223,
+          "label_0_phishing": 223,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "cf-ipfs.com",
+          "total_rows": 190,
+          "label_0_phishing": 190,
+          "label_1_legitimate": 0
+        },
+        {
+          "domain": "s3.amazonaws.com",
+          "total_rows": 182,
+          "label_0_phishing": 182,
+          "label_1_legitimate": 0
+        }
+      ]
+    },
+    "offline_registered_domain_etld1": {
+      "extractor": "tldextract.TLDExtract(suffix_list_urls=())",
+      "source_column": "Domain",
+      "unique_registered_domains": 175509,
+      "duplicate_registered_domain_rows_beyond_first": 60286,
+      "unique_registered_domains_appearing_more_than_once": 6013,
+      "registered_domains_appearing_in_both_classes": 120
+    }
+  },
+  "url_similarity_index_leakage": {
+    "available": true,
+    "column": "URLSimilarityIndex",
+    "why_it_is_target_leakage": "URLSimilarityIndex measures similarity against PhiUSIIL's legitimate reference URL index. Almost every legitimate row scores exactly 100.0 while phishing rows score strictly lower, making a trivial single-rule threshold nearly perfect on the benchmark despite being impossible to compute cleanly for unseen URLs in production.",
+    "per_class": {
+      "label_1_legitimate": {
+        "count": 134850,
+        "missing": 0,
+        "min": 100.0,
+        "q01": 100.0,
+        "q05": 100.0,
+        "q25": 100.0,
+        "median": 100.0,
+        "q75": 100.0,
+        "q95": 100.0,
+        "q99": 100.0,
+        "max": 100.0,
+        "mean": 100.0,
+        "std": 0.0,
+        "count_eq_100": 134850,
+        "pct_eq_100": 100.0,
+        "count_lt_100": 0,
+        "pct_lt_100": 0.0
+      },
+      "label_0_phishing": {
+        "count": 100945,
+        "missing": 0,
+        "min": 0.155574,
+        "q01": 5.068216,
+        "q05": 11.025079,
+        "q25": 32.120613,
+        "median": 51.419332,
+        "q75": 67.251462,
+        "q95": 83.471074,
+        "q99": 93.741497,
+        "max": 100.0,
+        "mean": 49.616973,
+        "std": 22.572082,
+        "count_eq_100": 786,
+        "pct_eq_100": 0.7786,
+        "count_lt_100": 100159,
+        "pct_lt_100": 99.2214
+      }
+    },
+    "histogram_per_class": {
+      "label_1_legitimate": {
+        "[0, 20)": 0,
+        "[20, 40)": 0,
+        "[40, 60)": 0,
+        "[60, 80)": 0,
+        "[80, 100)": 0,
+        "== 100": 134850,
+        "outside_0_100": 0
+      },
+      "label_0_phishing": {
+        "[0, 20)": 12658,
+        "[20, 40)": 22270,
+        "[40, 60)": 28374,
+        "[60, 80)": 29516,
+        "[80, 100)": 7341,
+        "== 100": 786,
+        "outside_0_100": 0
+      }
+    },
+    "trivial_rule_eq_100_predicts_legitimate": {
+      "rule": "predict label=1 (legitimate) iff URLSimilarityIndex == 100.0",
+      "evaluated_rows": 235795,
+      "tp": 134850,
+      "fp": 786,
+      "tn": 100159,
+      "fn": 0,
+      "accuracy": 0.996667,
+      "precision_legitimate": 0.994205,
+      "recall_legitimate": 1.0,
+      "f1_legitimate": 0.997094
+    },
+    "class_overlap_check": {
+      "label_1_legitimate_min": 100.0,
+      "label_0_phishing_max": 100.0,
+      "phishing_rows_at_or_above_min_legitimate": 786,
+      "strictly_disjoint_ranges": false
+    }
+  },
+  "column_categorization": {
+    "counts": {
+      "identifier_and_raw_string": 3,
+      "target": 1,
+      "leakage_proxy": 1,
+      "webpage_html_only": 29,
+      "url_string_lexical": 21,
+      "uncategorized": 0
+    },
+    "columns": {
+      "identifier_and_raw_string": [
+        "URL",
+        "Domain",
+        "TLD"
+      ],
+      "target": [
+        "label"
+      ],
+      "leakage_proxy": [
+        "URLSimilarityIndex"
+      ],
+      "webpage_html_only": [
+        "LineOfCode",
+        "LargestLineLength",
+        "HasTitle",
+        "Title",
+        "DomainTitleMatchScore",
+        "URLTitleMatchScore",
+        "HasFavicon",
+        "Robots",
+        "IsResponsive",
+        "NoOfURLRedirect",
+        "NoOfSelfRedirect",
+        "HasDescription",
+        "NoOfPopup",
+        "NoOfiFrame",
+        "HasExternalFormSubmit",
+        "HasSocialNet",
+        "HasSubmitButton",
+        "HasHiddenFields",
+        "HasPasswordField",
+        "Bank",
+        "Pay",
+        "Crypto",
+        "HasCopyrightInfo",
+        "NoOfImage",
+        "NoOfCSS",
+        "NoOfJS",
+        "NoOfSelfRef",
+        "NoOfEmptyRef",
+        "NoOfExternalRef"
+      ],
+      "url_string_lexical": [
+        "URLLength",
+        "DomainLength",
+        "IsDomainIP",
+        "CharContinuationRate",
+        "TLDLegitimateProb",
+        "URLCharProb",
+        "TLDLength",
+        "NoOfSubDomain",
+        "HasObfuscation",
+        "NoOfObfuscatedChar",
+        "ObfuscationRatio",
+        "NoOfLettersInURL",
+        "LetterRatioInURL",
+        "NoOfDegitsInURL",
+        "DegitRatioInURL",
+        "NoOfEqualsInURL",
+        "NoOfQMarkInURL",
+        "NoOfAmpersandInURL",
+        "NoOfOtherSpecialCharsInURL",
+        "SpacialCharRatioInURL",
+        "IsHTTPS"
+      ],
+      "uncategorized": []
+    },
+    "dataset_derived_lexical_review_notes": {
+      "TLDLegitimateProb": "Dataset-computed probability of the TLD appearing in legitimate sites; do NOT blindly reuse raw CSV values at inference \u2014 either exclude or compute strictly on the training split.",
+      "URLCharProb": "Dataset-computed character probability score derived from reference URL frequencies; must be reviewed for train/test leakage before modeling.",
+      "CharContinuationRate": "Character-type continuation ratio from PhiUSIIL paper; verify exact reproducibility purely from raw URL string before including."
+    }
+  }
+}

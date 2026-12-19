@@ -11,9 +11,24 @@ __pycache__/
 # Secrets & local databases (keep .env.example files tracked)
 .env
 .env.local
+.env.*
+!.env.example
 *.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
 
-# Raw downloaded datasets (fetched via script, not pushed to Git)
+# Raw downloaded datasets (fetched via ml/download_data.py, not pushed to Git)
 ml/data/*.csv
+ml/data/*.tsv
 ml/data/*.gz
 ml/data/*.zip
+ml/data/*.parquet
+ml/data/*.json
+
+# Explicitly keep generated audit/evaluation JSON and compact model files trackable
+!backend/artifacts/*.json
+!backend/artifacts/*.joblib
+!backend/artifacts/*.ubj

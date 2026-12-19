@@ -1,12 +1,12 @@
 {
   "deceptive_domain_stress_test": {
-    "generated_at_utc": "2026-12-19T07:41:04.950673+00:00",
+    "generated_at_utc": "2026-12-19T08:37:16.678601+00:00",
     "fixture_relpath": "ml/tests/deceptive_stress_test.json",
     "fixture_safety_notice": "All phishing/lookalike cases in this fixture are strictly synthetic and defanged using hxxps:// and [.] plus RFC 2606 reserved suffixes (.example / .test). NEVER fetch, ping, or open any URL in this file. Official brand domains are included strictly as offline lexical test strings.",
     "registry_relpath": "backend/artifacts/brand_registry.json",
     "registry_brand_count": 40,
     "registry_coverage_disclaimer": "Non-exhaustive academic prototype registry containing 40 curated everyday Philippine and global brands frequently impersonated in phishing links. Absence from this registry does NOT imply a domain is malicious, and matching a registered domain is an indicator only (Layer 1 ML still runs and compromised legitimate domains cannot be detected offline).",
-    "decision_threshold": 0.5,
+    "decision_threshold": 0.421573,
     "layer2_standalone_any_signal": {
       "metrics": {
         "total": 40,
@@ -152,7 +152,11 @@
         ],
         "matched_brand_ids": [
           "gcash"
-        ]
+        ],
+        "layer1_probability": 0.15376,
+        "layer1_pred": 0,
+        "layer1_plus_layer2_probability": 0.15376,
+        "layer1_plus_layer2_pred": 0
       },
       {
         "id": "legit_ph_02",
@@ -170,7 +174,11 @@
         ],
         "matched_brand_ids": [
           "maya"
-        ]
+        ],
+        "layer1_probability": 0.999756,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999756,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_ph_03",
@@ -188,7 +196,11 @@
         ],
         "matched_brand_ids": [
           "bdo"
-        ]
+        ],
+        "layer1_probability": 0.999788,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999788,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_ph_04",
@@ -206,7 +218,11 @@
         ],
         "matched_brand_ids": [
           "bpi"
-        ]
+        ],
+        "layer1_probability": 0.997265,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.997265,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_ph_05",
@@ -224,7 +240,11 @@
         ],
         "matched_brand_ids": [
           "landbank"
-        ]
+        ],
+        "layer1_probability": 0.184524,
+        "layer1_pred": 0,
+        "layer1_plus_layer2_probability": 0.184524,
+        "layer1_plus_layer2_pred": 0
       },
       {
         "id": "legit_ph_06",
@@ -242,7 +262,11 @@
         ],
         "matched_brand_ids": [
           "shopee"
-        ]
+        ],
+        "layer1_probability": 0.999556,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999556,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_ph_07",
@@ -260,7 +284,11 @@
         ],
         "matched_brand_ids": [
           "lazada"
-        ]
+        ],
+        "layer1_probability": 0.999601,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999601,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_ph_08",
@@ -278,7 +306,11 @@
         ],
         "matched_brand_ids": [
           "lbc"
-        ]
+        ],
+        "layer1_probability": 0.999592,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999592,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_global_01",
@@ -296,7 +328,11 @@
         ],
         "matched_brand_ids": [
           "google"
-        ]
+        ],
+        "layer1_probability": 0.999609,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999609,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_global_02",
@@ -314,7 +350,11 @@
         ],
         "matched_brand_ids": [
           "facebook"
-        ]
+        ],
+        "layer1_probability": 0.166288,
+        "layer1_pred": 0,
+        "layer1_plus_layer2_probability": 0.166288,
+        "layer1_plus_layer2_pred": 0
       },
       {
         "id": "legit_global_03",
@@ -332,7 +372,11 @@
         ],
         "matched_brand_ids": [
           "apple"
-        ]
+        ],
+        "layer1_probability": 0.999538,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999538,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "legit_global_04",
@@ -350,7 +394,11 @@
         ],
         "matched_brand_ids": [
           "microsoft"
-        ]
+        ],
+        "layer1_probability": 0.987109,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.987109,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "benign_edge_01",
@@ -364,7 +412,11 @@
         "layer2_max_severity": "info",
         "layer2_boost": 0.0,
         "layer2_signal_codes": [],
-        "matched_brand_ids": []
+        "matched_brand_ids": [],
+        "layer1_probability": 0.999875,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999875,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "benign_edge_02",
@@ -378,7 +430,11 @@
         "layer2_max_severity": "info",
         "layer2_boost": 0.0,
         "layer2_signal_codes": [],
-        "matched_brand_ids": []
+        "matched_brand_ids": [],
+        "layer1_probability": 0.999856,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999856,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "benign_edge_03",
@@ -392,7 +448,11 @@
         "layer2_max_severity": "info",
         "layer2_boost": 0.0,
         "layer2_signal_codes": [],
-        "matched_brand_ids": []
+        "matched_brand_ids": [],
+        "layer1_probability": 0.999859,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999859,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "benign_edge_04",
@@ -406,7 +466,11 @@
         "layer2_max_severity": "info",
         "layer2_boost": 0.0,
         "layer2_signal_codes": [],
-        "matched_brand_ids": []
+        "matched_brand_ids": [],
+        "layer1_probability": 0.999805,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999805,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "benign_edge_05",
@@ -420,7 +484,11 @@
         "layer2_max_severity": "info",
         "layer2_boost": 0.0,
         "layer2_signal_codes": [],
-        "matched_brand_ids": []
+        "matched_brand_ids": [],
+        "layer1_probability": 0.999482,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999482,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "benign_edge_06",
@@ -434,7 +502,11 @@
         "layer2_max_severity": "info",
         "layer2_boost": 0.0,
         "layer2_signal_codes": [],
-        "matched_brand_ids": []
+        "matched_brand_ids": [],
+        "layer1_probability": 0.999642,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999642,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_sub_01",
@@ -453,7 +525,11 @@
         ],
         "matched_brand_ids": [
           "gcash"
-        ]
+        ],
+        "layer1_probability": 0.999647,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999972,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_sub_02",
@@ -472,7 +548,11 @@
         ],
         "matched_brand_ids": [
           "bpi"
-        ]
+        ],
+        "layer1_probability": 0.995122,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999618,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_sub_03",
@@ -490,7 +570,11 @@
         ],
         "matched_brand_ids": [
           "bdo"
-        ]
+        ],
+        "layer1_probability": 0.999758,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999932,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_sub_04",
@@ -508,7 +592,11 @@
         ],
         "matched_brand_ids": [
           "lbc"
-        ]
+        ],
+        "layer1_probability": 0.999676,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999909,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_sub_05",
@@ -527,7 +615,11 @@
         ],
         "matched_brand_ids": [
           "gcash"
-        ]
+        ],
+        "layer1_probability": 0.999858,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999989,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_path_01",
@@ -545,7 +637,11 @@
         ],
         "matched_brand_ids": [
           "lbc"
-        ]
+        ],
+        "layer1_probability": 0.999537,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999699,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_path_02",
@@ -563,7 +659,11 @@
         ],
         "matched_brand_ids": [
           "shopee"
-        ]
+        ],
+        "layer1_probability": 0.999921,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999949,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_tld_01",
@@ -581,7 +681,11 @@
         ],
         "matched_brand_ids": [
           "gcash"
-        ]
+        ],
+        "layer1_probability": 0.999864,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999962,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_tld_02",
@@ -599,7 +703,11 @@
         ],
         "matched_brand_ids": [
           "landbank"
-        ]
+        ],
+        "layer1_probability": 0.999914,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999976,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_skel_01",
@@ -618,7 +726,11 @@
         ],
         "matched_brand_ids": [
           "google"
-        ]
+        ],
+        "layer1_probability": 0.999942,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999995,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_skel_02",
@@ -637,7 +749,11 @@
         ],
         "matched_brand_ids": [
           "paypal"
-        ]
+        ],
+        "layer1_probability": 0.99995,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999996,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_skel_03",
@@ -656,7 +772,11 @@
         ],
         "matched_brand_ids": [
           "microsoft"
-        ]
+        ],
+        "layer1_probability": 0.99987,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.99999,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_skel_04",
@@ -674,7 +794,11 @@
         ],
         "matched_brand_ids": [
           "bdo"
-        ]
+        ],
+        "layer1_probability": 0.999962,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999989,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_skel_05",
@@ -692,7 +816,11 @@
         ],
         "matched_brand_ids": [
           "maya"
-        ]
+        ],
+        "layer1_probability": 0.999918,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999977,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_typo_01",
@@ -710,7 +838,11 @@
         ],
         "matched_brand_ids": [
           "gcash"
-        ]
+        ],
+        "layer1_probability": 0.999836,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999954,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_typo_02",
@@ -728,7 +860,11 @@
         ],
         "matched_brand_ids": [
           "shopee"
-        ]
+        ],
+        "layer1_probability": 0.999714,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.99992,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_typo_03",
@@ -746,7 +882,11 @@
         ],
         "matched_brand_ids": [
           "facebook"
-        ]
+        ],
+        "layer1_probability": 0.999591,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999885,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_typo_04",
@@ -764,7 +904,11 @@
         ],
         "matched_brand_ids": [
           "lazada"
-        ]
+        ],
+        "layer1_probability": 0.999737,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999926,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_idn_01",
@@ -784,7 +928,11 @@
         ],
         "matched_brand_ids": [
           "paypal"
-        ]
+        ],
+        "layer1_probability": 0.999973,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999999,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_idn_02",
@@ -804,7 +952,11 @@
         ],
         "matched_brand_ids": [
           "google"
-        ]
+        ],
+        "layer1_probability": 0.999955,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999998,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_idn_03",
@@ -824,7 +976,11 @@
         ],
         "matched_brand_ids": [
           "gcash"
-        ]
+        ],
+        "layer1_probability": 0.999937,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999997,
+        "layer1_plus_layer2_pred": 1
       },
       {
         "id": "phish_idn_04",
@@ -843,12 +999,254 @@
         ],
         "matched_brand_ids": [
           "shopee"
-        ]
+        ],
+        "layer1_probability": 0.999925,
+        "layer1_pred": 1,
+        "layer1_plus_layer2_probability": 0.999994,
+        "layer1_plus_layer2_pred": 1
       }
     ],
     "layer1_vs_layer1_plus_layer2": {
-      "status": "pending_ml_train_py",
-      "note": "Layer 1 ML model (ml/train.py) has not been created yet. Re-run run_deceptive_evaluation() from ml/train.py with its trained layer1_predict_proba callable to populate true Layer 1 vs. Layer 1 + Layer 2 metrics without benchmark contamination."
+      "status": "evaluated",
+      "layer1_model_name": "xgboost",
+      "combination_formula": "1 - (1 - p_layer1) * (1 - boost_layer2)",
+      "layer1_only": {
+        "metrics": {
+          "total": 40,
+          "tp": 22,
+          "fp": 15,
+          "tn": 3,
+          "fn": 0,
+          "accuracy": 0.625,
+          "precision": 0.594595,
+          "recall": 1.0,
+          "f1": 0.745763,
+          "false_positive_rate": 0.833333
+        },
+        "by_category": {
+          "ascii_confusable_skeleton": {
+            "total": 5,
+            "flagged_as_phishing": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          },
+          "benign_edge_case_non_registry": {
+            "total": 6,
+            "flagged_as_phishing": 6,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "brand_in_path_or_tld_mismatch": {
+            "total": 4,
+            "flagged_as_phishing": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "brand_in_subdomain_or_userinfo": {
+            "total": 5,
+            "flagged_as_phishing": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          },
+          "official_global_legitimate": {
+            "total": 4,
+            "flagged_as_phishing": 3,
+            "correct": 1,
+            "accuracy": 0.25
+          },
+          "official_ph_legitimate": {
+            "total": 8,
+            "flagged_as_phishing": 6,
+            "correct": 2,
+            "accuracy": 0.25
+          },
+          "punycode_mixed_script": {
+            "total": 4,
+            "flagged_as_phishing": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "typosquat_edit_distance": {
+            "total": 4,
+            "flagged_as_phishing": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "layer1_plus_layer2": {
+        "metrics": {
+          "total": 40,
+          "tp": 22,
+          "fp": 15,
+          "tn": 3,
+          "fn": 0,
+          "accuracy": 0.625,
+          "precision": 0.594595,
+          "recall": 1.0,
+          "f1": 0.745763,
+          "false_positive_rate": 0.833333
+        },
+        "by_category": {
+          "ascii_confusable_skeleton": {
+            "total": 5,
+            "flagged_as_phishing": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          },
+          "benign_edge_case_non_registry": {
+            "total": 6,
+            "flagged_as_phishing": 6,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "brand_in_path_or_tld_mismatch": {
+            "total": 4,
+            "flagged_as_phishing": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "brand_in_subdomain_or_userinfo": {
+            "total": 5,
+            "flagged_as_phishing": 5,
+            "correct": 5,
+            "accuracy": 1.0
+          },
+          "official_global_legitimate": {
+            "total": 4,
+            "flagged_as_phishing": 3,
+            "correct": 1,
+            "accuracy": 0.25
+          },
+          "official_ph_legitimate": {
+            "total": 8,
+            "flagged_as_phishing": 6,
+            "correct": 2,
+            "accuracy": 0.25
+          },
+          "punycode_mixed_script": {
+            "total": 4,
+            "flagged_as_phishing": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "typosquat_edit_distance": {
+            "total": 4,
+            "flagged_as_phishing": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          }
+        }
+      }
+    },
+    "fixture_label": "Synthetic 40-case defanged stress-test fixture (NOT real-world PH prevalence; used to verify Layer 2 catches brand spoofing missed by lexical Layer 1 ML).",
+    "layer1_triage_thresholds": {
+      "binary_f1_threshold_used_above": 0.421573,
+      "suspicious_threshold": 0.147847,
+      "high_risk_threshold": 0.478494
+    }
+  },
+  "shortcut_ablation_and_mutation": {
+    "generated_at_utc": "2026-12-19T08:37:16.512290+00:00",
+    "architecture_matched_to": "xgboost",
+    "ablation_model_saved_to_disk": false,
+    "mutation_rule": "On all test phishing URLs: force scheme to https://, prepend 'www.' (skipping IP literals and hosts already starting with 'www.'), and strip trailing '/'.",
+    "test_phishing_urls_mutated": 15488,
+    "format_invariant_model": {
+      "feature_count": 39,
+      "includes_format_shortcuts": false,
+      "decision_threshold": 0.421573,
+      "test_metrics": {
+        "threshold": 0.421573,
+        "pr_auc": 0.93796,
+        "roc_auc": 0.925375,
+        "brier_score": 0.083545,
+        "f1": 0.870657,
+        "precision": 0.95021,
+        "recall": 0.803396,
+        "fpr": 0.032239,
+        "tp": 12443,
+        "fp": 652,
+        "tn": 19572,
+        "fn": 3045,
+        "latency_ms_per_1000_urls": 1.1912
+      },
+      "phishing_recall_before_mutation": 0.803396,
+      "phishing_recall_after_mutation": 0.803396,
+      "recall_shift_pp": 0.0,
+      "max_abs_prob_delta": 0.0
+    },
+    "shortcut_enabled_ablation_model": {
+      "feature_count": 41,
+      "added_shortcut_features": [
+        "has_https",
+        "has_www"
+      ],
+      "decision_threshold": 0.555053,
+      "test_metrics": {
+        "threshold": 0.555053,
+        "pr_auc": 0.998881,
+        "roc_auc": 0.998565,
+        "brier_score": 0.002353,
+        "f1": 0.997088,
+        "precision": 0.999351,
+        "recall": 0.994835,
+        "fpr": 0.000494,
+        "tp": 15408,
+        "fp": 10,
+        "tn": 20214,
+        "fn": 80
+      },
+      "phishing_recall_before_mutation": 0.994835,
+      "phishing_recall_after_mutation": 0.492639,
+      "recall_shift_pp": -50.219525,
+      "max_abs_prob_delta": 0.99976182
+    }
+  },
+  "bare_homepage_bias_audit": {
+    "generated_at_utc": "2026-12-19T08:37:16.557058+00:00",
+    "note": "Measures how often legitimate vs. phishing URLs carry a path or query string. PhiUSIIL contains many bare legitimate homepages, which is an important academic limitation.",
+    "deduplicated_full_dataset": {
+      "scope": "deduplicated_full_dataset",
+      "classes": {
+        "legitimate_is_phishing_0": {
+          "count": 134849,
+          "has_path_count": 0,
+          "has_path_pct": 0.0,
+          "bare_homepage_no_path_pct": 100.0,
+          "has_query_count": 0,
+          "has_query_pct": 0.0
+        },
+        "phishing_is_phishing_1": {
+          "count": 99331,
+          "has_path_count": 26552,
+          "has_path_pct": 26.7308,
+          "bare_homepage_no_path_pct": 73.2692,
+          "has_query_count": 6057,
+          "has_query_pct": 6.0978
+        }
+      }
+    },
+    "test_split": {
+      "scope": "test_split",
+      "classes": {
+        "legitimate_is_phishing_0": {
+          "count": 20224,
+          "has_path_count": 0,
+          "has_path_pct": 0.0,
+          "bare_homepage_no_path_pct": 100.0,
+          "has_query_count": 0,
+          "has_query_pct": 0.0
+        },
+        "phishing_is_phishing_1": {
+          "count": 15488,
+          "has_path_count": 4383,
+          "has_path_pct": 28.2993,
+          "bare_homepage_no_path_pct": 71.7007,
+          "has_query_count": 828,
+          "has_query_pct": 5.3461
+        }
+      }
     }
   }
 }

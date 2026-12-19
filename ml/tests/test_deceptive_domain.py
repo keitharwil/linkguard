@@ -3,9 +3,10 @@
 All URLs used here are either verified official domains (parsed purely as
 strings, never fetched) or synthetic RFC 2606 ``.example`` / ``.test`` domains.
 """
+from __future__ import annotations
+
 import socket
 import pytest
-from __future__ import annotations
 
 import json
 from pathlib import Path
